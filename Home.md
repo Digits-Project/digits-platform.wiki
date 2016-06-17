@@ -1,3 +1,5 @@
 Welcome to the digits-platform wiki!
 
-For more fun, check out @mcburton's [[barf 1.0.|barf-1]]
+There isn't much here at the moment. If you want to read something, check out @mcburton's barfs:
+- [[Barf 1 - a mess of thoughts on the implementation | barf 1]]
+- [[Barf 2 - the design of domains, urls, and identifiers | barf 2]]
