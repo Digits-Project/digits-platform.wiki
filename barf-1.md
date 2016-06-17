@@ -1,7 +1,7 @@
 ```
 date: 2016-06-08
 type: barf
-title: Barf 1.0 - Digits Implementationing
+title: Barf 1 - Digits Implementationing
 author: @mcburton
 ```
 We have been talking about two distinct but intertwined *things*, purposefully I might add, but for the purposes of the technical architecture they need to be very clearly delineated. One of these, the hosting solution, is a very ambitious hosting platform, the other, the publication, is more reasonably scoped.
