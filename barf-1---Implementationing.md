@@ -4,6 +4,9 @@ type: barf
 title: Barf 1 - Digits Implementationing
 author: @mcburton
 ```
+
+**DISCLAIMER**: Barfs are *literally* a barfing of ideas onto the page. These are not design documents and they will contradict themselves because they are *thinking through writing*. 
+
 We have been talking about two distinct but intertwined *things*, purposefully I might add, but for the purposes of the technical architecture they need to be very clearly delineated. One of these, the hosting solution, is a very ambitious hosting platform, the other, the publication, is more reasonably scoped.
 
 `http://digits.pub` - This is the name of a publication, called digits, which is the spiritual successor to Stanford LitLab Pamphlets. This is *Pittsburgh Digits*, although the Pittsburgh-ness is not indicated in the URL. It could be, but I like the elegance of `digits.pub`.
