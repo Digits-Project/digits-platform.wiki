@@ -5,6 +5,9 @@ title: Barf 2 - Domain and URL design
 author: @mcburton
 ```
 
+**DISCLAIMER**: Barfs are *literally* a barfing of ideas onto the page. These are not design documents and they will contradict themselves because they are *thinking through writing*. 
+
+
 So in our last meeting there was rough consensus around the domain and URL design for the various parts of the Digits infrastructure. The *Digits Platform* is actually made of two separate but intertwined platforms, `digits.pub` and `digits.hosting.` This document captures my thoughts about the design of *indentifiers* for the platform, for the overlay journals (I am not sure I'm happy calling them overlay journals, I think they need a new name), and for individual digits. My process for thinking about the infrastructure *begins* with the identifiers and then implements from there.
 
 For the purposes of explanation I am going to talk about the Digits Platform from the *inside out*. I think this might make it a bit easier to understand all the components of the infrastructure. Remember, for the purposes of this document I'm focusing on the domains and URLS, the *identifiers* and not getting bogged down by implementation details.
