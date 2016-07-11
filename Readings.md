@@ -12,3 +12,5 @@ A pile of things to read in no order other than the order they were copypasta'd.
 - http://melissagymrek.com/science/2014/08/29/docker-reproducible-research.html
 - http://handbook.dpconline.org/contents
 - http://frictionlessdata.io/
+- http://www.nature.com/news/arxiv-preprint-server-plans-multimillion-dollar-overhaul-1.20181
+- http://blogs.lse.ac.uk/impactofsocialsciences/2016/07/11/developing-socarxiv-an-open-archive-of-the-social-sciences/
