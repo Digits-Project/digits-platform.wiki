@@ -15,3 +15,10 @@ A pile of things to read in no order other than the order they were copypasta'd.
 - https://aas.org/posts/news/2016/07/aas-receives-sloan-foundation-grant-advance-scientific-software
 - http://www.nature.com/news/arxiv-preprint-server-plans-multimillion-dollar-overhaul-1.20181
 - http://blogs.lse.ac.uk/impactofsocialsciences/2016/07/11/developing-socarxiv-an-open-archive-of-the-social-sciences/
+- https://github.com/odewahn/thebe-server/blob/master/public/service-discovery-with-interlock.md
+- https://about.gitlab.com/downloads/
+- https://en.wikipedia.org/wiki/HAProxy
+- https://github.com/ehazlett/interlock
+- https://docs.docker.com/engine/userguide/labels-custom-metadata/
+- https://github.com/emccode/rexray
+- https://github.com/rqlite/rqlite
