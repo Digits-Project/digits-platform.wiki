@@ -1,7 +1,7 @@
 ```
 date: 2016-07-12
 type: barf
-title: barf 3 - stewardship
+title: barf 3 - stewardship and Digits as the Valinor of Digital Scholarship
 author: @mcburton
 ```
 
@@ -15,11 +15,9 @@ I recently had a conversation with [Andrew Odewahn](https://twitter.com/odewahn)
 
 Data as Document vs. Data as Flow is related to the ["doneness" problem identified by Brown et. al](http://digitalhumanities.org/dhq/vol/3/2/000040/000040.html), it raises questions about the identity of the scholarly work, what constitutes a "Digit" and what kinds of changes would cause a digit to become a new or different digit. Underlying this is an assumption that *change is constant*, digits can never be done and be continuously updated. The challenge revolves around the management and pace of those changed. Documentary data, of which a suitable analogy would be a text file in a git repository, the changes are punctuated, discrete, and meaningful. A change only occurs when a human decides to commit a change. The size and scope of those changes are delegated to the human and not defined by the design of the system. Data as flow on the other hand yield changes as a continuous flow of updates, as designated by the system, in the form of database updates or some pre-specified moments of differentiation. The analogy here would be a Google Drive document where changes are see live and revisions have no humanly meaningful semantics other than happening around the same time. 
 
-We might think then, with data-as-flow scholarship such as Infinite Ulysees, that particular moments during the lifetime of the project the platform be "versioned" or "editioned" where a static instance of the dynamic project be given a stable identifier, a citation, and shepherded into stewardship processes. 
+We might think then, with data-as-flow scholarship such as Infinite Ulysees, that particular moments during the lifetime of the project the platform be "versioned" or "editioned" where a static instance of the dynamic project be given a stable identifier, a citation, and shepherded into stewardship processes. Basically what this means is that the Digits Platform would actually not host a project like Infinite Ulysees, but rather host moments in Infinite Ulysees lifetime. Particular editions of the project, perhaps yearly backups, could be pushed into `digits.hosting` and then an Infinite Ulysees publication on `digits.pub` would gather each of these instances into a series of digital editions. The "live" version of Infinite Ulysses would need to be hosted and maintained on something outside the Digits infrastructure. 
 
-  
+The role of Digits in the cases of data-flowy projects would be to provide a repository for snapshots of live project and, perhaps importantly, a place for sunsetting such projects. At some point in the life-cycle of a digital project like Infinite Ulysees the flow of data will diminish to a trickle and eventually stop. The developers and maintainers will need to someday consider how they will shut it down. A last *sunset snapshot* could be taken and migrated into `digits.hosting`. The domain name, http://www.infiniteulysses.com/, could be changed to point at the "archived" non-live, version of the site that will run live, but unchanging, on the `digits.hosting` platform. 
 
-**Preservation metadata in Docker image labels**
-
-**Maintenance**
+In this way, Digits is the [Valinor](https://en.wikipedia.org/wiki/Valinor) of Digital Scholarship.
  
