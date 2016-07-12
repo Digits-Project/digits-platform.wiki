@@ -22,3 +22,4 @@ A pile of things to read in no order other than the order they were copypasta'd.
 - https://docs.docker.com/engine/userguide/labels-custom-metadata/
 - https://github.com/emccode/rexray
 - https://github.com/rqlite/rqlite
+- https://www.opencontainers.org/
