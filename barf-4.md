@@ -18,5 +18,5 @@ In a meeting/working session with Dan and Matt we sketched out the architecture 
 
 This architecture might be needlessly complicated. There are a lot of pieces and parts as well as some fairly redundant functionality (for example, `digits.pub` and `pgh.digits.pub` may just be webservers). One of the rationals for breaking up the entire system into these discrete components, as Docker images, is to make the system as *document oriented* as possible. My vision is the entire system can be described as a set of `Dockerfiles` (and `docker-compose.yml`s) which can be documented, versioned, and preserved. This document orientation stems from some of the thoughts I had in [[barf 3]] about dealing with the stewardship. Additionally, the relentless dockerization of the platform makes it easier to move.
 
-
+[[architecture.png]]
   
