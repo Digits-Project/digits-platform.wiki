@@ -23,3 +23,6 @@ A pile of things to read in no order other than the order they were copypasta'd.
 - https://github.com/emccode/rexray
 - https://github.com/rqlite/rqlite
 - https://www.opencontainers.org/
+- https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/
+- https://news.ycombinator.com/item?id=10782897
+- https://news.ycombinator.com/item?id=11044980
