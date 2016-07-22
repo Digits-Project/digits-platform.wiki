@@ -11,9 +11,11 @@ The purpose of this barf is to think through the design of a minimally functiona
 
 Pittsburgh Digits is the Minimum Viable Product, this means we need something living at http://pgh.digits.pub. We don't need anything at http://digits.pub or http://digits.hosting. I think http://digits.pub should re-direct to http://pgh.digits.pub (http://digits.hosting can remain a static placeholder on GitHub). This means we need something living at http://pgh.digits.pub and something to route requests to the appropriate places. Finally, we will need an image for each individual Digit.
 
+We can get SSL certificates from https://letsencrypt.org/
+
 So, for a MVP I think we need the following Docker images:
 
-- `digits-proxy` - This is the entry point to the system and routes incoming requests to the appropriate Docker container. This is an nginx image (either Ubuntu or Alpine) with a configuration file managed alongside the Dockerfile (and COPY/ADDed at build time). ~~For the MVP we will use the [official nginx build](https://hub.docker.com/_/nginx/).~~ The [configurable-http-proxy](https://github.com/jupyterhub/configurable-http-proxy) from Project Jupyter looks to be a better fit, it has an easy REST api for updating the routing table.
+- `digits-proxy` - This is the entry point to the system and routes incoming requests to the appropriate Docker container. This is an nginx image (either Ubuntu or Alpine) with a configuration file managed alongside the Dockerfile (and COPY/ADDed at build time). For the MVP we will use the [official nginx build](https://hub.docker.com/_/nginx/). The [configurable-http-proxy](https://github.com/jupyterhub/configurable-http-proxy) from Project Jupyter might be a better fit eventually, it has an easy REST api for updating the routing table.
 
 - `pgh-digits-pub` - This is an nginx server hosting http://pgh.digits.pub. The landing page will include information about Pittsburgh Digits and links to the individual digits. This will be a static page listing all the Digits associated with Pittsburgh Digits. 
 
