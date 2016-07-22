@@ -17,6 +17,11 @@ So, for a MVP I think we need the following Docker images:
 
 - `digits-proxy` - This is the entry point to the system and routes incoming requests to the appropriate Docker container. This is an nginx image (either Ubuntu or Alpine) with a configuration file managed alongside the Dockerfile (and COPY/ADDed at build time). For the MVP we will use the [official nginx build](https://hub.docker.com/_/nginx/). The [configurable-http-proxy](https://github.com/jupyterhub/configurable-http-proxy) from Project Jupyter might be a better fit eventually, it has an easy REST api for updating the routing table.
 
-- `pgh-digits-pub` - This is an nginx server hosting http://pgh.digits.pub. The landing page will include information about Pittsburgh Digits and links to the individual digits. This will be a static page listing all the Digits associated with Pittsburgh Digits. 
+- `pgh-digits-pub` - This is an nginx server hosting http://pgh.digits.pub. The landing page will include information about Pittsburgh Digits and links to the individual digits. This will be a static page listing all the Digits associated with Pittsburgh Digits.
 
 - `pgh-digit-0` - This is the first Digit, the manifesto. We need to figure out the content and form for this Digit.
+
+
+![How the three images connect together the MVP](mvp-architecture.png)
+
+The diagram above shows how three Docker containers constitute the minimum viable product.
