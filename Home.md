@@ -5,3 +5,4 @@ There isn't much here at the moment. If you want to read something, check out @m
 - [[Barf 2 - the design of domains, urls, and identifiers | barf 2]]
 - [[Barf 3 - stewardship and Digits as the Valinor of Digital Scholarship | barf 3]]
 - [[Barf 4 - enumerating components as Docker images | barf 4]]
+- [[Barf 5 - Minimum Viable Product | barf 5]]
