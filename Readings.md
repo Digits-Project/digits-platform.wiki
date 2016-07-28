@@ -18,6 +18,7 @@ A pile of things to read in no order other than the order they were copypasta'd.
 - https://github.com/odewahn/thebe-server/blob/master/public/service-discovery-with-interlock.md
 - https://about.gitlab.com/downloads/
 - https://en.wikipedia.org/wiki/HAProxy
+- https://github.com/jwilder/nginx-proxy
 - https://github.com/ehazlett/interlock
 - https://docs.docker.com/engine/userguide/labels-custom-metadata/
 - https://github.com/emccode/rexray
