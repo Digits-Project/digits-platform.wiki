@@ -32,4 +32,5 @@ A pile of things to read in no order other than the order they were copypasta'd.
 - http://nginx.org/en/docs/beginners_guide.html
 - https://github.com/jupyterhub/configurable-http-proxy
 - http://journalofdigitalhumanities.org/1-4/evaluating-multimodal-work-revisited-by-shannon-mattern/
+- https://www.jstor.org/stable/40271533?seq=1#page_scan_tab_contents
 - http://odewahn.github.io/patterns-of-code-as-media/www/introduction.html
