@@ -34,3 +34,7 @@ A pile of things to read in no order other than the order they were copypasta'd.
 - http://journalofdigitalhumanities.org/1-4/evaluating-multimodal-work-revisited-by-shannon-mattern/
 - https://www.jstor.org/stable/40271533?seq=1#page_scan_tab_contents
 - http://odewahn.github.io/patterns-of-code-as-media/www/introduction.html
+- http://www.nextplatform.com/2016/03/22/decade-container-control-google/
+- http://www.informationweek.com/cloud/infrastructure-as-a-service/virtualization-market-now-mature-gartner-finds/d/d-id/1325529
+- https://www.gartner.com/doc/3267118/containers-change-data-center-infrastructure
+- 
