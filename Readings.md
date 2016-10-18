@@ -38,3 +38,4 @@ A pile of things to read in no order other than the order they were copypasta'd.
 - http://www.informationweek.com/cloud/infrastructure-as-a-service/virtualization-market-now-mature-gartner-finds/d/d-id/1325529
 - https://www.gartner.com/doc/3267118/containers-change-data-center-infrastructure
 - http://rancher.com/rancher/
+- https://news.ycombinator.com/item?id=12722586
