@@ -39,3 +39,6 @@ A pile of things to read in no order other than the order they were copypasta'd.
 - https://www.gartner.com/doc/3267118/containers-change-data-center-infrastructure
 - http://rancher.com/rancher/
 - https://news.ycombinator.com/item?id=12722586
+- https://agaveapi.co/tooling/
+- https://www.tacc.utexas.edu/-/podcast-docker-for-science
+- https://blog.datacite.org/discussing-the-scholarly-container/
