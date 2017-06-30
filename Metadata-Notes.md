@@ -1,4 +1,6 @@
 ```yaml
+
+@context: http://purl.org/dc/terms/
 title: #required
 creator: #required
 subject:
